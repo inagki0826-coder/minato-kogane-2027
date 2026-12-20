@@ -1,0 +1,933 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>暦巫女 湊｜2027年 新春特別仕立て「黄金の巡り」ゴールドルチルクォーツ</title>
+<style>
+  :root {
+    --bg: #FAF7F0;
+    --bg-sub: #F2ECE0;
+    --surface: #FFFFFF;
+    --ink: #1F1C18;
+    --ink-muted: #5A5349;
+    --navy: #1B2A3D;
+    --gold: #A67C2E;
+    --gold-light: #DFC793;
+    --gold-bg: #FBF5E6;
+    --accent: #8C2D2D;
+    --border: #DFD6C5;
+    --radius: 12px;
+    --shadow: 0 8px 28px rgba(31, 28, 24, 0.08);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif JP", Georgia, serif;
+    background: var(--bg);
+    color: var(--ink);
+    font-size: 17px;
+    line-height: 1.9;
+    -webkit-font-smoothing: antialiased;
+  }
+  .sans {
+    font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
+  }
+  .draft-bar {
+    background: var(--navy);
+    color: #F4EFE4;
+    text-align: center;
+    padding: 10px 16px;
+    font-size: 13px;
+    letter-spacing: 0.04em;
+  }
+  .container {
+    max-width: 820px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+  /* Hero */
+  .hero {
+    background: linear-gradient(180deg, #162130 0%, #202F42 62%, var(--bg) 62%);
+    padding: 40px 0 36px;
+    color: #FAF7F0;
+  }
+  .hero-kicker {
+    display: inline-block;
+    border: 1px solid var(--gold-light);
+    color: var(--gold-light);
+    padding: 4px 16px;
+    font-size: 13px;
+    letter-spacing: 0.14em;
+    border-radius: 999px;
+    margin-bottom: 18px;
+  }
+  .hero-head {
+    text-align: center;
+    margin-bottom: 28px;
+  }
+  .hero h1 {
+    font-size: clamp(22px, 4.1vw, 32px);
+    line-height: 1.5;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    margin-bottom: 14px;
+  }
+  .hero h1 .em {
+    color: #EBD29B;
+  }
+  .hero-sub {
+    font-size: 16px;
+    color: #E2DACB;
+    max-width: 640px;
+    margin: 0 auto 22px;
+  }
+  .hero-media {
+    background: var(--surface);
+    border-radius: var(--radius);
+    overflow: hidden;
+    box-shadow: 0 16px 40px rgba(15, 22, 32, 0.22);
+    border: 1px solid rgba(166, 124, 46, 0.28);
+  }
+  .hero-media img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+  .caption {
+    font-size: 12.5px;
+    color: var(--ink-muted);
+    padding: 10px 16px;
+    background: #F8F4EC;
+    border-top: 1px solid var(--border);
+    line-height: 1.5;
+  }
+  .badges {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 22px;
+  }
+  .badge {
+    background: var(--surface);
+    color: var(--navy);
+    border: 1px solid var(--gold);
+    padding: 7px 14px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+  }
+  .badge strong { color: var(--accent); }
+  .cta-wrap {
+    text-align: center;
+    margin-top: 26px;
+  }
+  .btn-main {
+    display: inline-block;
+    background: linear-gradient(135deg, #9C7224, #C1943C);
+    color: #FFFFFF;
+    text-decoration: none;
+    padding: 16px 34px;
+    border-radius: 999px;
+    font-size: 17px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    box-shadow: 0 8px 20px rgba(166, 124, 46, 0.34);
+    transition: transform 0.15s ease, opacity 0.15s ease;
+  }
+  .btn-main:hover { transform: translateY(-2px); opacity: 0.96; }
+  /* Sections */
+  section {
+    padding: 56px 0;
+  }
+  section.alt {
+    background: var(--bg-sub);
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+  }
+  .sec-kicker {
+    text-align: center;
+    color: var(--gold);
+    font-size: 13px;
+    letter-spacing: 0.18em;
+    margin-bottom: 8px;
+    font-weight: 700;
+  }
+  h2 {
+    text-align: center;
+    font-size: clamp(22px, 3.8vw, 29px);
+    line-height: 1.48;
+    color: var(--navy);
+    margin-bottom: 28px;
+    letter-spacing: 0.04em;
+  }
+  h2::after {
+    content: "";
+    display: block;
+    width: 56px;
+    height: 2px;
+    background: var(--gold);
+    margin: 14px auto 0;
+  }
+  p + p { margin-top: 16px; }
+  /* Empathy box */
+  .check-box {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--gold);
+    border-radius: var(--radius);
+    padding: 26px 26px;
+    box-shadow: var(--shadow);
+  }
+  .check-list {
+    list-style: none;
+    display: grid;
+    gap: 14px;
+  }
+  .check-list li {
+    position: relative;
+    padding-left: 28px;
+  }
+  .check-list li::before {
+    content: "◆";
+    position: absolute;
+    left: 0;
+    color: var(--gold);
+    font-size: 14px;
+    top: 2px;
+  }
+  /* Feature split / figure */
+  .photo-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    margin: 26px 0;
+  }
+  .photo-card img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+  .honest-note {
+    background: var(--gold-bg);
+    border: 1px solid var(--gold-light);
+    border-radius: var(--radius);
+    padding: 22px 24px;
+    margin-top: 24px;
+  }
+  .honest-note h3 {
+    font-size: 18px;
+    color: var(--navy);
+    margin-bottom: 10px;
+  }
+  /* 3 Reasons */
+  .reason-grid {
+    display: grid;
+    gap: 18px;
+    margin-top: 24px;
+  }
+  .reason-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 24px;
+    box-shadow: var(--shadow);
+  }
+  .reason-num {
+    display: inline-block;
+    background: var(--navy);
+    color: var(--gold-light);
+    font-size: 12px;
+    letter-spacing: 0.12em;
+    padding: 3px 12px;
+    border-radius: 4px;
+    margin-bottom: 10px;
+  }
+  .reason-card h3 {
+    font-size: 19px;
+    color: var(--navy);
+    margin-bottom: 10px;
+  }
+  /* Calendar */
+  .cal-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--surface);
+    border-radius: var(--radius);
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    margin: 22px 0;
+  }
+  .cal-table th, .cal-table td {
+    padding: 14px 16px;
+    border-bottom: 1px solid var(--border);
+    text-align: left;
+    vertical-align: top;
+  }
+  .cal-table th {
+    background: var(--navy);
+    color: #FAF7F0;
+    font-size: 14px;
+    font-weight: 600;
+  }
+  .cal-table tr.highlight {
+    background: var(--gold-bg);
+  }
+  .tag-lucky {
+    display: inline-block;
+    background: var(--accent);
+    color: #FFFFFF;
+    font-size: 12px;
+    padding: 2px 8px;
+    border-radius: 4px;
+    margin-bottom: 4px;
+  }
+  /* Plans */
+  .plan-grid {
+    display: grid;
+    gap: 24px;
+    margin-top: 28px;
+  }
+  .plan-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 28px 24px;
+    box-shadow: var(--shadow);
+    position: relative;
+  }
+  .plan-card.recommended {
+    border: 2px solid var(--gold);
+    background: linear-gradient(180deg, #FFFDF7 0%, #FFFFFF 100%);
+  }
+  .plan-ribbon {
+    display: inline-block;
+    background: var(--gold);
+    color: #FFFFFF;
+    font-size: 13px;
+    font-weight: 700;
+    padding: 4px 14px;
+    border-radius: 999px;
+    margin-bottom: 12px;
+  }
+  .plan-ribbon.navy { background: var(--navy); }
+  .plan-ribbon.accent { background: var(--accent); }
+  .plan-title {
+    font-size: 22px;
+    color: var(--navy);
+    margin-bottom: 4px;
+  }
+  .plan-sub {
+    font-size: 14.5px;
+    color: var(--ink-muted);
+    margin-bottom: 16px;
+  }
+  .plan-price-row {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 14px 0;
+    border-top: 1px dashed var(--border);
+    border-bottom: 1px dashed var(--border);
+    margin-bottom: 16px;
+  }
+  .plan-price {
+    font-size: 31px;
+    font-weight: 700;
+    color: var(--navy);
+  }
+  .plan-tax {
+    font-size: 14px;
+    color: var(--ink-muted);
+  }
+  .plan-limit {
+    margin-left: auto;
+    background: #F6E9E9;
+    color: var(--accent);
+    font-size: 13px;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 4px;
+  }
+  .plan-list {
+    list-style: none;
+    display: grid;
+    gap: 9px;
+    margin-bottom: 22px;
+  }
+  .plan-list li {
+    padding-left: 22px;
+    position: relative;
+    font-size: 15.5px;
+  }
+  .plan-list li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: var(--gold);
+    font-weight: 700;
+  }
+  .plan-btn {
+    display: block;
+    width: 100%;
+    text-align: center;
+    padding: 15px 20px;
+    border-radius: 8px;
+    background: var(--navy);
+    color: #FFFFFF;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+  }
+  .plan-card.recommended .plan-btn {
+    background: linear-gradient(135deg, #9C7224, #C1943C);
+  }
+  .plan-note {
+    font-size: 12.5px;
+    color: var(--ink-muted);
+    margin-top: 10px;
+    text-align: center;
+  }
+  /* Steps */
+  .flow-list {
+    list-style: none;
+    display: grid;
+    gap: 16px;
+  }
+  .flow-list li {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 20px 22px;
+    display: grid;
+    grid-template-columns: 52px 1fr;
+    gap: 14px;
+    align-items: start;
+  }
+  .flow-step {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: var(--navy);
+    color: var(--gold-light);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 15px;
+  }
+  .flow-list h3 {
+    font-size: 17.5px;
+    color: var(--navy);
+    margin-bottom: 4px;
+  }
+  /* FAQ */
+  .faq-list {
+    display: grid;
+    gap: 12px;
+  }
+  details {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 18px 20px;
+  }
+  summary {
+    font-weight: 700;
+    color: var(--navy);
+    cursor: pointer;
+    font-size: 16.5px;
+  }
+  details p {
+    margin-top: 12px;
+    padding-top: 12px;
+    border-top: 1px solid var(--border);
+    color: var(--ink);
+    font-size: 15.5px;
+  }
+  /* Tokushoho & Footer */
+  .legal-box {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 24px;
+    font-size: 14.5px;
+  }
+  .legal-box dl {
+    display: grid;
+    grid-template-columns: 180px 1fr;
+    gap: 12px 18px;
+  }
+  .legal-box dt {
+    font-weight: 700;
+    color: var(--navy);
+  }
+  .legal-box dd {
+    color: var(--ink-muted);
+    border-bottom: 1px dotted var(--border);
+    padding-bottom: 10px;
+  }
+  .notice-box {
+    margin-top: 22px;
+    padding: 16px 18px;
+    background: #F4EFE4;
+    border-radius: 8px;
+    font-size: 13px;
+    color: var(--ink-muted);
+    line-height: 1.75;
+  }
+  footer {
+    background: var(--navy);
+    color: #CFC7B7;
+    text-align: center;
+    padding: 28px 16px;
+    font-size: 13px;
+  }
+  @media (max-width: 640px) {
+    body { font-size: 16px; }
+    .legal-box dl { grid-template-columns: 1fr; gap: 4px; }
+    .plan-limit { margin-left: 0; }
+    .cal-table th, .cal-table td { padding: 11px 10px; font-size: 14.5px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="draft-bar sans">
+  【確認用試作LP・未公開】STORES決済URL・確定納期はスペース社回答後に差し替えます
+</div>
+
+<header class="hero">
+  <div class="container">
+    <div class="hero-head">
+      <div class="hero-kicker sans">暦巫女 湊｜2027年 新春・特別仕立て【PR】</div>
+      <h1>
+        今年こそ、お金の不安を手放す一年へ。<br>
+        <span class="em">“金運の王様”希少ゴールドルチル</span><br>
+        「黄金の巡り（こがねのめぐり）」
+      </h1>
+      <p class="hero-sub sans">
+        通帳を見てため息をつく毎日に、2027年の節目で静かな区切りを。<br>
+        暦巫女 湊がお一人ずつの金運の流れを読み解き、豊かな巡りを願う祈りを込めて選定する、新春・先着15名様限定の特別な一本です。
+      </p>
+    </div>
+
+    <div class="hero-media">
+      <img src="images/hero_rutile_main.jpg" alt="ゴールドルチルクォーツのお守りブレスレット「黄金の巡り」と和紙・桐箱">
+      <p class="caption sans">※画像はイメージです。天然石のため、水晶の透明度や黄金色の針（ルチル）の入り方は一点ずつ異なります。</p>
+    </div>
+
+    <div class="badges sans">
+      <span class="badge">新春受付 <strong>先着15名様限定</strong>（各プラン5名）</span>
+      <span class="badge">全プラン 税込・送料無料</span>
+      <span class="badge">お届け目安 約4〜5週間（2月中旬〜下旬順次）</span>
+      <span class="badge">和紙の選定お手紙付き</span>
+    </div>
+
+    <div class="cta-wrap">
+      <a href="#plans" class="btn-main sans">梅・竹・松の3プランを見る</a>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="container">
+    <p class="sec-kicker sans">NEW YEAR 2027</p>
+    <h2>こんな「お金の重荷」を、<br>今年こそ手放しませんか？</h2>
+    <div class="check-box">
+      <ul class="check-list">
+        <li>買い物や支払いのたび、<strong>「これで足りるかな…」と胸の奥がきゅっと重くなる</strong>ことがある</li>
+        <li>物価が上がり続ける中で、<strong>先々の暮らしや老後のゆとりを思うと、夜ふとため息が出る</strong></li>
+        <li>これまで家族や周りのために頑張ってきたのに、<strong>自分のために気持ちよくお金を使えた記憶が何年もない</strong></li>
+        <li>「来年こそは金運の流れを変えたい」と願いながら、<strong>結局いつもと同じ一年に戻ってしまう</strong></li>
+      </ul>
+    </div>
+    <p style="margin-top: 24px;">
+      もし一つでも胸に響いたなら、それはあなたが怠けていたからではありません。
+      お金の巡りには<strong>「器（受け皿）」と「節目の切り替え」</strong>があり、忙しい毎日のままでは古い流れを引きずりやすいだけなのです。
+    </p>
+    <div class="honest-note">
+      <h3>想像してみてください。お金の不安から解き放たれた2027年を</h3>
+      <p>
+        値札を見て小さくためらわなくていい。通帳を開くたびに心がざわつかなくていい。<br>
+        朝、温かいお茶を淹れながら手元の黄金の針をそっと眺めた瞬間、<strong>「ああ、今年はお金の心配に振り回されなくて大丈夫だ」</strong>と胸の奥から静かな安心感が満ちていく――。<br>
+        年末年始から立春（2月4日）へと気が切り替わるこの節目に、あなたの「豊かさを受け取る器」を新しく調える特別な一本をお届けします。
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="container">
+    <p class="sec-kicker sans">THE MECHANISM</p>
+    <h2>「本当に、石を持つことで<br>お金の悩みは軽くなるの？」</h2>
+    <p>
+      ここまでお読みになり、きっと胸の奥でこう感じられたのではないでしょうか。<br>
+      <strong>「きれいな石なのは分かるけれど、本当にブレスレットを持つだけで、私のこのお金の不安や我慢の日々が変わるものなの？」</strong>――とても自然な疑問です。
+    </p>
+    <p>
+      実は、最新のシニア調査でも<strong>7割以上の方が「貯蓄があっても減る恐怖で使えない」</strong>と答えています。
+      お金の悩みの正体は、残高の数字そのもの以上に、<strong>「どうせ減っていく」「私は我慢する側だ」という無意識の不安のクセ（閉じた器）</strong>にあるのです。
+    </p>
+
+    <div class="reason-grid">
+      <div class="reason-card">
+        <span class="reason-num sans">解決の仕組み 01｜不安のクセを「手元の黄金」で断ち切る</span>
+        <h3>気合いでは変えられない「心の向き」を毎日整えます</h3>
+        <p>通帳やスーパーの値札を見るたび、人は無意識に不安へ引き戻されます。世界の資産家や華僑が財の節目にゴールドルチルを手元に置いたのは、<strong>光を受けて輝く黄金の針が目に入るたび「お金は減るものでなく豊かに巡るもの」という受け取る器へ毎日何度でも立ち戻るため</strong>でした。</p>
+      </div>
+      <div class="reason-card">
+        <span class="reason-num sans">解決の仕組み 02｜「迷い・焦り」が消え、良いご縁と選択を引き寄せる</span>
+        <h3>心の余白が生まれると、お金の巡り方が変わり始めます</h3>
+        <p>不安や焦りのまま下す選択は、不思議とお金やご縁を遠ざけます。本物のルチルがもたらす静かな安心感と誇りが手元にあることで、無駄な我慢や焦りを手放し、<strong>「本当に価値あるもの・豊かな好機」を逃さず掴める自分</strong>へ自然と切り替わっていきます。</p>
+      </div>
+      <div class="reason-card">
+        <span class="reason-num sans">解決の仕組み 03｜暦巫女の祈り＋専用のお手紙が「ひとりの不安」を包む</span>
+        <h3>もう、お金の心配と一人で向き合わなくて大丈夫です</h3>
+        <p>市販の既製品ではなく、あなたの生年月日と願いから選び抜き、<strong>暦巫女 湊の金運祈念（祈り）</strong>と<strong>2027年の開運の合図を記した和紙のお手紙</strong>を添えてお届けするからこそ、「私は守られている・今年こそ流れが変わる」という揺るがない心の支えになります。</p>
+      </div>
+    </div>
+
+    <div class="honest-note" style="margin-top: 28px;">
+      <h3>5つの悩み別｜この一本が手元にある暮らしの変化</h3>
+      <ul class="check-list" style="margin-top: 14px;">
+        <li><strong>貯蓄が減るのが怖くて使えない方へ：</strong>手元の黄金が「巡りの安心」を思い出させ、罪悪感なく旅行やランチを優雅に楽しめる心へ。</li>
+        <li><strong>物価高の節約疲れと孤独を感じる方へ：</strong>暦巫女の祈りと和紙のお手紙が「もう一人で我慢しなくていい」と寄り添い、値札に縛られすぎない余白を取り戻す。</li>
+        <li><strong>家族優先で自分を後回しにしてきた方へ：</strong>自分の生年月日と願いだけで仕立てた桐箱の一本が、「これからは私が人生の主役」と福を呼び込むスイッチに。</li>
+        <li><strong>定年後の先行きに焦りを感じる方へ：</strong>安物の気休めを卒業し、2/19己巳・2/28天赦日に本物ルチルを迎える決断そのものが、60代からの主導権を握る一歩に。</li>
+        <li><strong>最近ツキが停滞し、もう一段の追い風が欲しい方へ：</strong>資産家が選ぶ太針ルチルと先着5名の特別仕立てが、「本物を見抜く強運の私」の勢いを再び加速させる。</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <p class="sec-kicker sans">WHY GOLD RUTILE QUARTZ</p>
+    <h2>なぜ「ゴールドルチル」なのか。<br>古来より“金運の王様”と称される理由</h2>
+    <p>
+      澄み渡る天然水晶の奥に、まばゆい黄金色の針状結晶（ルチル）が自然の営みで封じ込められた<strong>ゴールドルチルクォーツ</strong>。
+      数ある天然石の中でも別格の存在とされ、古来より世界の資産家や華僑の実業家たちが<strong>「ここぞという財の節目」に必ず手元に置いたと語り継がれる“金運の王様”</strong>です。
+    </p>
+
+    <div class="photo-card">
+      <img src="images/closeup_rutile_needles.jpg" alt="ゴールドルチルクォーツ内部の黄金色の針状結晶クローズアップ">
+      <p class="caption sans">※画像はイメージです。光を受けると水晶の奥で黄金色の針が繊細にきらめきます。天然石特有の微細な内包物や色味の個性があります。</p>
+    </div>
+
+    <p>
+      水晶の中を縦横に走る黄金の針は、古くから<strong>「散らばっていたお金のご縁を一本に束ね、豊かな巡りを呼び込むアンテナ」</strong>の象徴とされてきました。
+      とりわけ専門店で高く評価される<strong>「①曇りの少ない透明感」</strong>と<strong>「②光を返して輝く黄金の針」</strong>を備えた粒は年々希少になっており、同じ模様の粒は世界に二つとない一期一会の宝物です。
+    </p>
+
+    <div class="honest-note">
+      <h3>だからこそ、妥協のない「本物の一本」だけを</h3>
+      <p>
+        安価な量産品や、誰にでも同じ既製品を並べることはいたしません。
+        古来より財運・福運の象徴とされてきた本物のゴールドルチルを、<strong>あなたの生年月日と願いに合わせて選び抜く</strong>からこそ、手にした瞬間から「今年こそ流れが変わる」と胸を張れるお守りになります。
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="container">
+    <p class="sec-kicker sans">TIME &amp; RARITY</p>
+    <h2>お届けまで「約4〜5週間」・<br>「先着15名様限定」にしている理由</h2>
+    <p>
+      一般的な通販のように、注文の翌日にすぐお届けすることはできません。
+      今回の新春受付は<strong>先着15名様限定（梅5・竹5・松5）</strong>とし、ご入金確認後から<strong>約4〜5週間（2027年2月中旬〜下旬ごろより順次発送）</strong>という、じっくりとしたお時間をいただいております。
+    </p>
+
+    <div class="reason-grid">
+      <div class="reason-card">
+        <span class="reason-num sans">理由 01｜あなた専用の金運の暦を読み解く</span>
+        <h3>ご注文をいただいてから、お一人ずつ鑑定・選定します</h3>
+        <p>お申し込み後に伺う「生年月日」と「今年こそ手放したいお金の不安・叶えたい豊かな暮らし」をもとに、暦巫女 湊がお一人ずつの2027年の金運の扉が開く流れを読み解きます。</p>
+      </div>
+      <div class="reason-card">
+        <span class="reason-num sans">理由 02｜暦巫女の金運祈念（祈り・想い）と和紙のお手紙</span>
+        <h3>豊かな巡りが途切れないよう、祈りを込めて仕立てます</h3>
+        <p>あなたの2027年に豊かな巡りと心強い追い風が届くよう、<strong>「暦巫女の金運祈念（祈り・想い）」</strong>を込めて一本ずつ石を選定。さらに、石を選んだ理由と<strong>2027年の「金運を呼び込む開運の合図」</strong>を和紙のお手紙へ一通ずつ書き下ろしてお届けします。</p>
+      </div>
+      <div class="reason-card">
+        <span class="reason-num sans">理由 03｜国内職人による一点ずつの仕立て・限定15名枠</span>
+        <h3>手首サイズに合わせて組み上げ、桐箱等へ収めます</h3>
+        <p>国内の専門職人があなたの手首サイズに合わせて一点ずつ組み上げ、化粧箱または桐箱（竹・松は浄化用天然水晶さざれ石付き）へ収めます。お一人ずつ深く向き合い祈りを込めるため、一度にお受けできるのは15名様が上限です。</p>
+      </div>
+    </div>
+
+    <div class="photo-card">
+      <img src="images/box_letter_craft.jpg" alt="桐箱に収めたゴールドルチルクォーツ・和紙のお手紙・浄化用さざれ石">
+      <p class="caption sans">※画像は竹・松プラン（桐箱・和紙のお手紙・浄化用さざれ石）のイメージです。実物の箱仕様・色味は一部異なる場合があります。</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <p class="sec-kicker sans">LUCKY CALENDAR 2027</p>
+    <h2>2027年の金運吉日に合わせた、<br>お使い始めの目安</h2>
+    <p>
+      約4〜5週間（2月中旬〜下旬）というお届け時期には、暦の上での大切な意味があります。
+      じっくり祈りを込めて仕立てた一本を、<strong>2027年上半期屈指の金運吉日</strong>に合わせて使い始めていただける設計です。
+    </p>
+
+    <table class="cal-table sans">
+      <thead>
+        <tr>
+          <th style="width: 30%;">2027年の日付</th>
+          <th style="width: 32%;">暦の節目・吉日</th>
+          <th>本企画とのつながり</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>1月2日（土）</strong></td>
+          <td><strong>初巳（はつみ）の日</strong></td>
+          <td>2027年最初の金運・弁財天のご縁日（特別案内開始）</td>
+        </tr>
+        <tr>
+          <td><strong>1月9日（土）</strong></td>
+          <td><strong>初の一粒万倍日</strong></td>
+          <td>新春枠・先着15名様の受付締切日（予定）</td>
+        </tr>
+        <tr>
+          <td><strong>2月4日（木）</strong></td>
+          <td><strong>立春 × 寅の日</strong></td>
+          <td>暦の上での2027年の本格的な始まり</td>
+        </tr>
+        <tr class="highlight">
+          <td><strong>2月19日（金）</strong></td>
+          <td><span class="tag-lucky">おすすめ吉日①</span><br><strong>己巳（つちのとみ）の日</strong></td>
+          <td>60日に一度しか巡らない大金運の吉日（2月中旬発送分のお使い始め目安）</td>
+        </tr>
+        <tr class="highlight">
+          <td><strong>2月28日（日）</strong></td>
+          <td><span class="tag-lucky">おすすめ吉日②</span><br><strong>天赦日 × 寅の日</strong></td>
+          <td>2027年最初の「天赦日」と寅の日が重なる最強開運日（2月下旬発送分のお使い始め目安）</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="container">
+    <p class="sec-kicker sans">WEARING IMAGE</p>
+    <h2>派手すぎず、大人の手元に<br>上品になじむ8mm〜10mm玉</h2>
+    <div class="photo-card">
+      <img src="images/wearing_hand_senior.jpg" alt="60代女性の手首に上品になじむゴールドルチルクォーツブレスレット着用イメージ">
+      <p class="caption sans">※着用イメージです（8mm玉モデル）。朝のお茶の時間や普段のお出かけにも、自然になじむ落ち着いた輝きです。</p>
+    </div>
+    <p>
+      「金運の石はギラギラしていて外で着けにくそう」というお声をよくいただきます。
+      「黄金の巡り」は、澄んだ水晶と優しい色合いのシトリン、そして繊細な金針のルチルを調和させているため、お洋服にもお着物にも品よく寄り添います。
+    </p>
+  </div>
+</section>
+
+<section id="plans">
+  <div class="container">
+    <p class="sec-kicker sans">THREE PLANS</p>
+    <h2>新春特別仕立て 3つのプラン<br>（各5名様・先着15名様限定）</h2>
+    <p style="text-align: center;">
+      すべて<strong>税込・送料無料</strong>です。各プランの受付上限（各5名様）に達した時点で、そのプランの受付は終了となります。
+    </p>
+
+    <div class="photo-card">
+      <img src="images/plans_three_bracelets.jpg" alt="左から梅・竹・松の3プランのゴールドルチルクォーツブレスレット比較イメージ">
+      <p class="caption sans">左から【梅】初光（8mm）／【竹】金巡（8mm）／【松】極金（10mm中心）。※画像はイメージです。</p>
+    </div>
+
+    <div class="plan-grid">
+      <!-- 梅 -->
+      <article class="plan-card">
+        <span class="plan-ribbon navy sans">【梅】はじまりの金運守</span>
+        <h3 class="plan-title">初光（はつひかり）</h3>
+        <p class="plan-sub sans">まずは上品に、ゴールドルチルを日常へ迎えたい方へ</p>
+        <div class="plan-price-row sans">
+          <span class="plan-price">29,800円</span>
+          <span class="plan-tax">（税込・送料無料）</span>
+          <span class="plan-limit">先着5名様限定</span>
+        </div>
+        <ul class="plan-list sans">
+          <li>厳選ゴールドルチルクォーツ（複数粒・8mm）＋シトリン＋本水晶（8mm玉）</li>
+          <li>暦巫女 湊の和紙「選定理由のお手紙」</li>
+          <li>2027年・暦のお使い始めしおり</li>
+          <li>専用化粧箱入り</li>
+        </ul>
+        <a href="#order-notice" class="plan-btn sans">【梅】初光を申し込む（STORES接続予定）</a>
+        <p class="plan-note sans">※ご入金確認後、約4〜5週間（2月中旬〜下旬ごろ）より順次発送</p>
+      </article>
+
+      <!-- 竹 -->
+      <article class="plan-card recommended">
+        <span class="plan-ribbon sans">【竹】一番人気・おすすめ（1日あたり約136円）</span>
+        <h3 class="plan-title">金巡（きんめぐり）</h3>
+        <p class="plan-sub sans">澄んだ金針ルチル・桐箱・さざれ石まで揃う、2027年のお金の巡りを調える王道の一本</p>
+        <div class="plan-price-row sans">
+          <span class="plan-price">49,800円</span>
+          <span class="plan-tax">（税込・送料無料）</span>
+          <span class="plan-limit">先着5名様限定</span>
+        </div>
+        <ul class="plan-list sans">
+          <li><strong>高透明ゴールドルチルクォーツ中心（8〜9mm玉）</strong>＋シトリン＋本水晶</li>
+          <li>暦巫女 湊の和紙「選定理由と2027年・金運の合図のお手紙」</li>
+          <li>2027年・暦のお使い始めしおり</li>
+          <li><strong>浄化用 天然水晶さざれ石</strong>（外した時の休ませ処）</li>
+          <li><strong>白木 桐箱入り</strong></li>
+        </ul>
+        <a href="#order-notice" class="plan-btn sans">【竹】金巡を申し込む（STORES接続予定）</a>
+        <p class="plan-note sans">※1年間（365日）毎日寄り添う一生もののお守りとして1日約136円／ご入金確認後、約4〜5週間より順次発送</p>
+      </article>
+
+      <!-- 松 -->
+      <article class="plan-card">
+        <span class="plan-ribbon accent sans">【松】最上位・特別仕立て</span>
+        <h3 class="plan-title">極金（きわみきん）</h3>
+        <p class="plan-sub sans">最高グレードの透明・太針ルチルと、春の読み直し付き</p>
+        <div class="plan-price-row sans">
+          <span class="plan-price">79,800円</span>
+          <span class="plan-tax">（税込・送料無料）</span>
+          <span class="plan-limit">先着5名様限定</span>
+        </div>
+        <ul class="plan-list sans">
+          <li><strong>最高グレード透明・太針系ゴールドルチルクォーツ中心（9〜10mm大玉厳選品）</strong></li>
+          <li>暦巫女 湊の和紙「選定理由のお手紙」＋暦のお使い始めしおり</li>
+          <li>浄化用 天然水晶さざれ石</li>
+          <li><strong>お届け2週間後の「2027年・春の金運と暦の読み直し」1回</strong>（メールまたはLINE）</li>
+          <li><strong>高級桐箱（水引掛け）入り</strong></li>
+        </ul>
+        <a href="#order-notice" class="plan-btn sans">【松】極金を申し込む（STORES接続予定）</a>
+        <p class="plan-note sans">※ご入金確認後、約4〜5週間（2月中旬〜下旬ごろ）より順次発送</p>
+      </article>
+    </div>
+
+    <div class="honest-note sans" style="margin-top: 26px;">
+      <h3>迷われた方へ｜今のあなたにぴったりの選び方</h3>
+      <ul class="check-list" style="margin-top: 12px;">
+        <li><strong>【梅】初光（29,800円）が合う方：</strong>まずは無理のないご予算で、本物のゴールドルチルと和紙のお手紙を「毎日の心の杖」として迎えたい方</li>
+        <li><strong>【竹】金巡（49,800円・一番人気）が合う方：</strong>減る恐怖や我慢続きの毎日に区切りをつけ、<strong>高透明ルチル・桐箱・浄化用さざれ石</strong>まで整った一生ものの一本で2027年の流れをしっかり変えたい方</li>
+        <li><strong>【松】極金（79,800円・先着5名）が合う方：</strong>妥協のない最高グレードの太針ルチル（9〜10mm大玉）と<strong>春の金運・暦の読み直し</strong>を味方につけ、もう一段上の豊かな追い風を掴みたい方</li>
+      </ul>
+    </div>
+
+    <div id="order-notice" class="honest-note sans" style="margin-top: 20px;">
+      <h3>受付期間とご注意</h3>
+      <p>
+        ・受付締切：<strong>2027年1月9日（土・初の一粒万倍日）23:59まで</strong>（または各プラン先着5名様に達し次第終了）<br>
+        ・お届け目安：ご入金確認後、<strong>約4〜5週間（2027年2月中旬〜下旬ごろより順次発送）</strong><br>
+        ※本番公開時、上記ボタンは限定公開のSTORES決済ページへ接続されます。
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="container">
+    <p class="sec-kicker sans">HOW TO ORDER</p>
+    <h2>ご注文からお届けまでの流れ</h2>
+    <ol class="flow-list sans">
+      <li>
+        <div class="flow-step">01</div>
+        <div>
+          <h3>ご希望のプランを選んでご注文</h3>
+          <p>梅・竹・松の中からご希望のプランを選び、決済ページよりお申し込みください。</p>
+        </div>
+      </li>
+      <li>
+        <div class="flow-step">02</div>
+        <div>
+          <h3>生年月日・手首サイズ・ひとこと願いをご返信</h3>
+          <p>ご注文完了メールのご案内（または備考欄）にて、①生年月日、②手首サイズ、③2027年に大切にしたい願いのひとこと、をお知らせください。</p>
+        </div>
+      </li>
+      <li>
+        <div class="flow-step">03</div>
+        <div>
+          <h3>暦の読み解き・祈りを込めた選定・職人仕立て</h3>
+          <p>湊がお一人ずつ暦を読み解き、祈り（想い）を込めて石を選定し、和紙のお手紙を執筆。国内の専門職人がサイズに合わせて一点ずつ組み上げます。</p>
+        </div>
+      </li>
+      <li>
+        <div class="flow-step">04</div>
+        <div>
+          <h3>箱に収めてお届け（約4〜5週間目安）</h3>
+          <p>2027年2月中旬〜下旬ごろより順次発送いたします。2/19（己巳の日）や2/28（天赦日×寅の日）などのお使い始めにもご活用ください。</p>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <p class="sec-kicker sans">Q &amp; A</p>
+    <h2>よくあるご質問</h2>
+    <div class="faq-list sans">
+      <details open>
+        <summary>Q. 手首のサイズはどのように測ればよいですか？</summary>
+        <p>細い紙や紐を手首の骨のすぐ下あたりにぴったりと巻き、印をつけて定規で測ってください。実寸に<strong>＋0.5cm（ぴったりめ）〜＋1.0cm（ゆったりめ）</strong>を足した内周サイズがおすすめです。迷われた場合は実寸のままお知らせいただければ、ちょうどよいサイズでお仕立てします。</p>
+      </details>
+      <details>
+        <summary>Q. お届けまでに約4〜5週間かかるのはなぜですか？</summary>
+        <p>既製品の在庫を流すのではなく、ご注文をいただいてからお一人ずつ暦の読み解き・祈りを込めた選定・和紙のお手紙の執筆・国内職人によるサイズ別組み上げを行うためです。年末年始の配送事情にも余裕を持たせ、確実にお届けできるよう約4〜5週間を目安にしております。</p>
+      </details>
+      <details>
+        <summary>Q. お手入れや浄化は難しいですか？</summary>
+        <p>難しいお作法は不要です。普段は外した後に柔らかな乾いた布でそっと拭くだけで十分です。竹・松プランには「浄化用天然水晶さざれ石」をお付けしますので、お休みになる時にその上へそっと置いてあげてください。入浴時や水仕事の際は外していただくとゴムが長持ちします。</p>
+      </details>
+      <details>
+        <summary>Q. 返品やキャンセルはできますか？</summary>
+        <p>お一人ずつの生年月日と手首サイズに合わせて仕立てる受注生産品のため、お客様都合によるキャンセル・返品・交換はお受けしておりません。万が一、初期不良や誤配送がございました場合は、到着後7日以内にお問い合わせ窓口までご連絡ください。速やかに交換・対応いたします。</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="container">
+    <p class="sec-kicker sans">LEGAL INFORMATION</p>
+    <h2>特定商取引法に基づく表記</h2>
+    <div class="legal-box sans">
+      <dl>
+        <dt>販売事業者</dt>
+        <dd>合同会社Luck-Note（暦巫女 湊）</dd>
+        <dt>運営者詳細・所在地等</dt>
+        <dd><a href="https://my55p.com/lp/l897HL1E" target="_blank" rel="noopener">運営者情報ページ</a> および STORES特定商取引法表記（<a href="https://chuuonnohoshiyomi.stores.jp/tokushoho" target="_blank" rel="noopener">こちら</a>）に準拠（※新ショップ開設時は該当URLへ更新）</dd>
+        <dt>お問い合わせ</dt>
+        <dd>info_am@my55p.com</dd>
+        <dt>販売価格・送料</dt>
+        <dd>梅 29,800円／竹 49,800円／松 79,800円（すべて税込・送料無料）</dd>
+        <dt>受付上限・締切</dt>
+        <dd>新春枠 先着15名様限定（各プラン5名）／2027年1月9日（土）23:59まで（予定・確定後に更新）</dd>
+        <dt>引き渡し時期</dt>
+        <dd>ご入金確認後、約4〜5週間（2027年2月中旬〜下旬ごろより順次発送予定・スペース社回答後に確定）</dd>
+        <dt>返品・交換特約</dt>
+        <dd>受注生産品のため、不良品・誤配送以外の返品・交換・キャンセルはお受けできません。不良品・誤配送は到着後7日以内にご連絡ください。</dd>
+      </dl>
+
+      <div class="notice-box">
+        <strong>ご注意・ご案内</strong><br>
+        ・本ページは合同会社Luck-Noteが運営する「暦巫女 湊」のプロモーション（PR）ページです。<br>
+        ・「暦巫女 湊」は日本の暦と開運の知恵をお伝えするキャラクター・ブランド表現であり、本商品は天然石を用いたお守りアクセサリーです。特定の金銭的成果・開運結果・身体的または医療的効果を保証するものではありません。<br>
+        ・掲載写真はすべてイメージです。天然石の特性上、色味・透明度・金針の入り方・微細な内包物には一点ずつ個体差があります。
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="sans">
+  <p>&copy; 2027 暦巫女 湊 ／ 合同会社Luck-Note All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>

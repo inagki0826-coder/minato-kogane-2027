@@ -487,8 +487,75 @@
     background: var(--navy);
     color: #CFC7B7;
     text-align: center;
-    padding: 28px 16px;
+    padding: 28px 16px 88px;
     font-size: 13px;
+  }
+  /* 5-type solution cards */
+  .type5-grid {
+    display: grid;
+    gap: 12px;
+    margin-top: 16px;
+  }
+  .type5-card {
+    background: #FFFFFF;
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--gold);
+    border-radius: 8px;
+    padding: 14px 16px;
+  }
+  .type5-card .t-head {
+    font-weight: 700;
+    color: var(--navy);
+    font-size: 15.5px;
+    margin-bottom: 4px;
+  }
+  .type5-card .t-body {
+    font-size: 14.5px;
+    color: var(--ink);
+    line-height: 1.7;
+  }
+  /* Sticky bottom CTA bar */
+  .sticky-cta {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(22, 33, 48, 0.96);
+    border-top: 1px solid rgba(223, 199, 147, 0.45);
+    padding: 10px 16px;
+    z-index: 90;
+    backdrop-filter: blur(6px);
+  }
+  .sticky-inner {
+    max-width: 820px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .sticky-copy {
+    color: #FAF7F0;
+    font-size: 13.5px;
+    line-height: 1.35;
+  }
+  .sticky-copy strong {
+    color: #EBD29B;
+  }
+  .sticky-btn {
+    background: linear-gradient(135deg, #9C7224, #C1943C);
+    color: #FFFFFF;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 14px;
+    padding: 10px 20px;
+    border-radius: 999px;
+    white-space: nowrap;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+  }
+  @media (max-width: 640px) {
+    .sticky-copy { font-size: 12px; }
+    .sticky-btn { font-size: 13px; padding: 9px 14px; }
   }
   @media (max-width: 640px) {
     body { font-size: 16px; }
@@ -501,7 +568,7 @@
 <body>
 
 <div class="draft-bar sans">
-  【確認用試作LP・未公開】STORES決済URL・確定納期はスペース社回答後に差し替えます
+  暦巫女 湊｜特別案内メール読者様 限定公開ページ（新春枠・先着15名様限定）
 </div>
 
 <header class="hero">
@@ -597,13 +664,28 @@
 
     <div class="honest-note" style="margin-top: 28px;">
       <h3>5つの悩み別｜この一本が手元にある暮らしの変化</h3>
-      <ul class="check-list" style="margin-top: 14px;">
-        <li><strong>貯蓄が減るのが怖くて使えない方へ：</strong>手元の黄金が「巡りの安心」を思い出させ、罪悪感なく旅行やランチを優雅に楽しめる心へ。</li>
-        <li><strong>物価高の節約疲れと孤独を感じる方へ：</strong>暦巫女の祈りと和紙のお手紙が「もう一人で我慢しなくていい」と寄り添い、値札に縛られすぎない余白を取り戻す。</li>
-        <li><strong>家族優先で自分を後回しにしてきた方へ：</strong>自分の生年月日と願いだけで仕立てた桐箱の一本が、「これからは私が人生の主役」と福を呼び込むスイッチに。</li>
-        <li><strong>定年後の先行きに焦りを感じる方へ：</strong>安物の気休めを卒業し、2/19己巳・2/28天赦日に本物ルチルを迎える決断そのものが、60代からの主導権を握る一歩に。</li>
-        <li><strong>最近ツキが停滞し、もう一段の追い風が欲しい方へ：</strong>資産家が選ぶ太針ルチルと先着5名の特別仕立てが、「本物を見抜く強運の私」の勢いを再び加速させる。</li>
-      </ul>
+      <div class="type5-grid sans">
+        <div class="type5-card">
+          <div class="t-head">① 貯蓄があっても「減る恐怖」で使えない方へ</div>
+          <div class="t-body">手元の黄金が「お金は減るものではなく豊かに巡るもの」と思い出させ、罪悪感なく旅行やホテルのランチを優雅に楽しめる心へ。</div>
+        </div>
+        <div class="type5-card">
+          <div class="t-head">② 物価高の「節約疲れ」とひとりの心細さを抱える方へ</div>
+          <div class="t-body">暦巫女の金運祈念と和紙のお手紙が「もう一人で我慢し続けなくて大丈夫」とそっと寄り添い、値札に縛られすぎない余白を取り戻す。</div>
+        </div>
+        <div class="type5-card">
+          <div class="t-head">③ 家族優先でずっと自分を後回しにしてきた方へ</div>
+          <div class="t-body">自分の生年月日と願いだけで仕立てた桐箱の一本が、「これからは私が人生の主役」と自分自身へ福を呼び込むスイッチに。</div>
+        </div>
+        <div class="type5-card">
+          <div class="t-head">④ 60代以降の先行きに焦りを感じる方へ</div>
+          <div class="t-body">安物の気休めを卒業し、2/19己巳・2/28天赦日に本物ルチルを迎える決断そのものが、これからの金運の主導権を握る一歩に。</div>
+        </div>
+        <div class="type5-card">
+          <div class="t-head">⑤ ツキの停滞を破り、もう一段の追い風が欲しい方へ</div>
+          <div class="t-body">世界の資産家が財の節目に選ぶ太針ルチルと先着5名の特別仕立てが、「本物を見抜く強運の私」の勢いを再び加速させる。</div>
+        </div>
+      </div>
     </div>
   </div>
 </section>
@@ -764,7 +846,7 @@
           <li>2027年・暦のお使い始めしおり</li>
           <li>専用化粧箱入り</li>
         </ul>
-        <a href="#order-notice" class="plan-btn sans">【梅】初光を申し込む（STORES接続予定）</a>
+        <a href="https://chuuonnohoshiyomi.stores.jp/items/6b27ca35aba2737842310b9c" target="_blank" rel="noopener" class="plan-btn sans">【梅】初光を申し込む（29,800円・先着5名様）</a>
         <p class="plan-note sans">※ご入金確認後、約4〜5週間（2月中旬〜下旬ごろ）より順次発送</p>
       </article>
 
@@ -785,7 +867,7 @@
           <li><strong>浄化用 天然水晶さざれ石</strong>（外した時の休ませ処）</li>
           <li><strong>白木 桐箱入り</strong></li>
         </ul>
-        <a href="#order-notice" class="plan-btn sans">【竹】金巡を申し込む（STORES接続予定）</a>
+        <a href="https://chuuonnohoshiyomi.stores.jp/items/6b27cadcba6a862826b90e22" target="_blank" rel="noopener" class="plan-btn sans">【竹】金巡を申し込む（49,800円・一番人気）</a>
         <p class="plan-note sans">※1年間（365日）毎日寄り添う一生もののお守りとして1日約136円／ご入金確認後、約4〜5週間より順次発送</p>
       </article>
 
@@ -806,7 +888,7 @@
           <li><strong>お届け2週間後の「2027年・春の金運と暦の読み直し」1回</strong>（メールまたはLINE）</li>
           <li><strong>高級桐箱（水引掛け）入り</strong></li>
         </ul>
-        <a href="#order-notice" class="plan-btn sans">【松】極金を申し込む（STORES接続予定）</a>
+        <a href="https://chuuonnohoshiyomi.stores.jp/items/6b27cb27167e5e2666b1172c" target="_blank" rel="noopener" class="plan-btn sans">【松】極金を申し込む（79,800円・先着5名様）</a>
         <p class="plan-note sans">※ご入金確認後、約4〜5週間（2月中旬〜下旬ごろ）より順次発送</p>
       </article>
     </div>
@@ -825,7 +907,7 @@
       <p>
         ・受付締切：<strong>2027年1月9日（土・初の一粒万倍日）23:59まで</strong>（または各プラン先着5名様に達し次第終了）<br>
         ・お届け目安：ご入金確認後、<strong>約4〜5週間（2027年2月中旬〜下旬ごろより順次発送）</strong><br>
-        ※本番公開時、上記ボタンは限定公開のSTORES決済ページへ接続されます。
+        ・決済方法：クレジットカード・銀行振込・コンビニ決済等（公式STORES決済ページにて安全にお手続きいただけます）
       </p>
     </div>
   </div>
@@ -928,6 +1010,16 @@
 <footer class="sans">
   <p>&copy; 2027 暦巫女 湊 ／ 合同会社Luck-Note All Rights Reserved.</p>
 </footer>
+
+<div class="sticky-cta sans">
+  <div class="sticky-inner">
+    <div class="sticky-copy">
+      <strong>新春・先着15名様限定</strong>（各プラン5名）<br>
+      税込・送料無料｜2027年2月中旬〜下旬順次お届け
+    </div>
+    <a href="#plans" class="sticky-btn">3プランを見る</a>
+  </div>
+</div>
 
 </body>
 </html>
